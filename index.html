@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural de Ideias</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+    <header class="mural-header-new">
+        <h1 class="mural-title-new">
+            <span class="title-line-new">MURAL DE IDEIAS</span>
+        </h1>
+        <button id="ordenar-btn" class="ordenar-btn-new">Ordenar por Autor</button>
+    </header>
+    
+    <main id="mural-container-new">
+    </main>
+
+    <div class="modal-overlay-new" id="modal-adicionar-recado">
+        <div class="modal-content-new">
+            <span class="close-btn-new">&times;</span>
+            <h2 class="form-title-new">ADICIONE UMA IDEIA</h2>
+            <form id="form-recado">
+                <div class="form-group-new">
+                    <label for="autor" class="label-new">Autor:</label>
+                    <input type="text" id="autor" name="autor" required>
+                </div>
+                <div class="form-group-new">
+                    <label for="mensagem" class="label-new">Ideia:</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Descreva sua ideia..." required></textarea>
+                </div>
+                <button type="submit" class="submit-btn-new">Adicionar</button>
+            </form>
+        </div>
+    </div>
+
+    <button class="add-button-new">
+        <img src="mais.png" alt="Adicionar recado">
+    </button>
+    
+    <script src="scripts.js"></script> </body>
+</html>
